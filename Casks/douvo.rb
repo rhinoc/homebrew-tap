@@ -1,6 +1,6 @@
 cask "douvo" do
-  version "0.1.41"
-  sha256 "7443c6e616a43ec14e60b56ad6eb0c2976d120975d9b6c36e6f73a97ef021328"
+  version "0.1.42"
+  sha256 "2cbd21358c70e7241c722a8d39328c07c780fc7289305028251ec408b891f56b"
 
   url "https://github.com/rhinoc/douvo/releases/download/v#{version}/douvo-#{version}-macos.dmg",
       verified: "github.com/rhinoc/douvo/"
